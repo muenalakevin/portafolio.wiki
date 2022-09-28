@@ -12,5 +12,7 @@ https://wagedollar.io/
 Plataforma para empresa de Reino Unido y Colombia
 https://bloxtrade.uk/
 
+Página web para el laboratorio clinico de la Cruz Roja
+https://www.cruzvital.com/
 
 _**La mayoría de proyectos se encuentran privados.**_
