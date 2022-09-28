@@ -6,13 +6,13 @@ https://siagroec.com/
 Página web para la empresa publica de la UNACH
 https://www.epunach.com.ec/
 
-Plataforma para la empresa Wage Dollar SA
+Plataforma para la empresa Wage Dollar S.A.
 https://wagedollar.io/
 
-Plataforma para empresa de Reino Unido y Colombia
+Plataforma de inversiones para empresa de Reino Unido y Colombia
 https://bloxtrade.uk/
 
-Página web para el laboratorio clinico de la Cruz Roja
+Página web para el laboratorio clínico de la Cruz Roja
 https://www.cruzvital.com/
 
 _**La mayoría de proyectos se encuentran privados.**_
