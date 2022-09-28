@@ -1,4 +1,4 @@
-# **Proyectos desarrollados que se encuentran publicados**
+# **Proyectos destacados**
 
 Página de venta de pulpas y frutas
 https://siagroec.com/
